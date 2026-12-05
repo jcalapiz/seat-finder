@@ -436,12 +436,12 @@
             max-width: 900px;
             margin: 0 auto;
 
-            border: 1px solid var(--border);
-            border-radius: 11px;
+            border: none;
+            border-radius: 0;
             overflow: hidden;
 
-            background: var(--white);
-            box-shadow: 0 8px 26px rgba(52, 65, 54, 0.08);
+            background: transparent;
+            box-shadow: none;
         }
 
         .chart-scroll {
@@ -632,7 +632,9 @@
             }
 
             #seatingChartImage {
-                min-width: 600px;
+                width: 100%;
+                min-width: 0;
+                height: auto;
             }
         }
 
